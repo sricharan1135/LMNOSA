@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>WELCOME TO MY PROFILE</h1>
+    <nav>
+      <a href="#home"><button>Home</button></a>
+      <a href="#about"><button>About</button></a>
+      <a href="#skills"><button>Skills</button></a>
+      <a href="#projects"><button>Projects</button></a>
+      <a href="#contact"><button>Contact</button></a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>    
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div>
+        <h1>Hi, I'm Sricharan </h1>
+        <img src="/pic.jpg" alt="my pic" width="200px" height="200px">
+        <p>Computer Science Undergraduate | Specializing in AI & ML |Lifelong Learner <br>
+          Aspiring Web Developer | Flutter Enthusiast | Tech Explorer.</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h1>About Me</h1>
+      <div>
+        <p>I’m Sricharan, a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at KKR&ksr institute of technology and sciences (KITS) (2023–2027).</br> I’m passionate about building web applications, mobile apps with Flutter, and exploring modern technologies. Currently, I’m interning at LMNOSA Technology, where I’m gaining real-world experience in software development and problem-solving.</p>      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h1>My Skills</h1>
+      <ol>
+        <li>C</li>
+        <li>Java (Basics)</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ol>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <ul>
+        <li><b>Smart Plantation Using Hybrid Tractor</b> – A solar + petrol-powered tractor with IoT-based plantation system.</li>
+        <li><b>Machine Learning Crop Recommendation</b> – Predicts best crops using Random Forest & SVM models.</li>
+      </ul>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <div class="contact-info">
+        <p>Email: sricharanpanidapu@gmail.com</p>
+        <p>LinkedIn: linkedin.com/in/panidapusricharan</p>
+      </div>
+
+      <p>Feel free to get in touch with me by iusing the given below :</p>
+
+
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Your name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Your email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" rows="5" placeholder="Your message" required></textarea><br><br>
+
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sri Charan. All rights reserved.</p>
+    </div>
+  </footer> 
+  
+  <!-- Script for dynamic year -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
